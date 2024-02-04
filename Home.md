@@ -3,7 +3,16 @@
 		<h2 class="name">diệt mối giá rẻ br</h2>
 		<div class="Answer">
 			<p class="text">
+				<img src="https://wiki.thuongmai.blog/images/dietmoi/dietmoire.jpg" width="100%" height="350px" alt="diet moi br"/><br><br>
 				Diệt mối giá rẻ (br) Bà Rịa Vũng Tàu Long Điền Tân Thành Xuyên Mộc Việt Nam, diệt mối giá rẻ toàn quốc bao gồm côn trùng mối ruồi muỗi kiến gián chuột bọ chuyên nghiệp.
+				<ul>
+					<li>Có xe cơ động</li>
+					<li>Chuyên nghiệp</li>
+					<li>Phun xịt an toàn</li>
+					<li>Đào tạo thực tế</li>
+					<li>Thiết bị hiện đại</li>
+				</ul>
+				Diệt mối tận gốc br phục vụ tại nhà khách nhà nghỉ resort khách sạn khu văn hóa điểm vui chơi điểm du lịch dịch vụ khu nghỉ dưỡng biệt thự nhà hàng sòng bài sân bóng trường học kho xưởng.<br><br>
 				<table style="width: 100%;">
 					<tr>
 						<td style="width: 50%;">
