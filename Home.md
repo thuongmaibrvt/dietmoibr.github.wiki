@@ -63,20 +63,4 @@
 			</p>
 		</div>
 	</div>
-
-	<div class="Question cssSelector" id="#diệt-mối-tận-gốc-br">
-		<h2 class="name">diệt mối tận gốc br</h2>
-		<div class="Answer">
-			<p class="text">
-				Diệt mối tận gốc br phục vụ tại nhà khách nhà nghỉ resort khách sạn khu văn hóa điểm vui chơi điểm du lịch dịch vụ khu nghỉ dưỡng biệt thự nhà hàng sòng bài sân bóng trường học kho xưởng.
-				<ul>
-					<li>Có xe cơ động</li>
-					<li>Chuyên nghiệp</li>
-					<li>Phun xịt an toàn</li>
-					<li>Đào tạo thực tế</li>
-					<li>Thiết bị hiện đại</li>
-				</ul>
-			</p>
-		</div>
-	</div>
 </div>
