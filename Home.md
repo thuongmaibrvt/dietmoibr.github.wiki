@@ -24,12 +24,12 @@
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
-									<li><a href="dietmoi/baria/diet-moi-long-tam.md" title="diệt mối br" target="_blank">Long Tâm</a></li>
-									<li><a href="dietmoi/baria/diet-moi-phuoc-nguyen.md" title="diệt mối br" target="_blank">Phước Nguyên</a></li>
-									<li><a href="dietmoi/baria/diet-moi-phuoc-hung.md" title="diệt mối br" target="_blank">Phước Hưng</a></li>
-									<li><a href="dietmoi/baria/diet-moi-hoa-long.md" title="diệt mối br" target="_blank">Hòa Long</a></li>
+									<li>Long Tâm</li>
+									<li>Phước Nguyên</li>
+									<li>Phước Hưng</li>
+									<li>Hòa Long</li>
 									<li></li>
-								</ul>
+								</ul><br>
 								Diệt mối Bà Rịa Long Tâm Phước Nguyên Phước Hưng Hòa Long... giá rẻ.
 							</p>
 						</td>
@@ -39,12 +39,12 @@
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
-									<li><a href="dietmoi/vungtau/diet-moi-p2.md" title="diệt mối br" target="_blank">Phường 2</a></li>
-									<li><a href="dietmoi/vungtau/diet-moi-p5.md" title="diệt mối br" target="_blank">Phường 5</a></li>
-									<li><a href="dietmoi/vungtau/diet-moi-p7.md" title="diệt mối br" target="_blank">Phường 7</a></li>
-									<li><a href="dietmoi/vungtau/diet-moi-p8.md" title="diệt mối br" target="_blank">Phường 8</a></li>
-									<li><a href="dietmoi/vungtau/diet-moi-p10.md" title="diệt mối br" target="_blank">Phường 10</a></li>
-								</ul>
+									<li>Phường 2</li>
+									<li>Phường 5</li>
+									<li>Phường 7</li>
+									<li>Phường 8</li>
+									<li>Phường 10</li>
+								</ul><br>
 								Diệt mối Vũng Tàu phường 7 phường 8 phường 10 Rạch Dừa Gò Găng... giá rẻ.
 							</p>
 						</td>
@@ -56,9 +56,9 @@
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
-									<li><a href="dietmoi/longdien/diet-moi-phuoc-hai.md" title="diệt mối br" target="_blank">Phước Hải</a></li>
-									<li><a href="dietmoi/longdien/diet-moi-long-hai.md" title="diệt mối br" target="_blank">Long Hải</a></li>
-								</ul>
+									<li>Phước Hải</li>
+									<li>Long Hải</li>
+								</ul><br>
 								Diệt mối Long Điền An Ngãi An Nhứt Phước Hải Long Hải... giá rẻ.
 							</p>
 						</td>
@@ -68,9 +68,9 @@
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
-									<li><a href="dietmoi/xuyenmoc/diet-moi-phuoc-thuan.md" title="diệt mối br" target="_blank">Phước Thuận</a></li>
+									<li>Phước Thuận</li>
 									<li></li>
-								</ul>
+								</ul><br>
 								Diệt mối Xuyên Mộc Hồ Tràm Phước Thuận Phước Bửu... giá rẻ.
 							</p>
 						</td>
@@ -82,9 +82,9 @@
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
-									<li><a href="dietmoi/tanthanh/diet-moi-my-xuan.md" title="diệt mối br" target="_blank">Mỹ Xuân</a></li>
-									<li><a href="dietmoi/tanthanh/diet-moi-phu-my.md" title="diệt mối br" target="_blank">Phú Mỹ</a></li>
-								</ul>
+									<li>Mỹ Xuân</li>
+									<li>Phú Mỹ</li>
+								</ul><br>
 								Diệt mối Tân Thành Mỹ Xuân Phú Mỹ Tốc Tiên Châu Pha Ngãi Giao... giá rẻ.
 							</p>
 						</td>
