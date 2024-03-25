@@ -20,7 +20,7 @@
 					<tr>
 						<td style="width: 50%;">
 							<img class="image" src="https://wiki.thuongmai.blog/images/news/ba-ria.jpg" width="100%;" alt="diet moi br"/>
-							<h3><a href="dietmoi/baria/diet-moi-ba-ria.md" title="diệt mối br" target="_blank">Bà Rịa</a></h3>
+							<h3>Bà Rịa</h3>
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
@@ -35,7 +35,7 @@
 						</td>
 						<td style="width: 50%;">
 							<img class="image" src="https://wiki.thuongmai.blog/images/news/vung-tau.jpg" width="100%;" alt="diet moi br"/>
-							<h3><a href="dietmoi/vungtau/diet-moi-vung-tau.md" title="diệt mối br" target="_blank">Vũng Tàu</a></h3>
+							<h3>Vũng Tàu</h3>
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
@@ -52,7 +52,7 @@
 					<tr>
 						<td style="width: 50%;">
 							<img class="image" src="https://wiki.thuongmai.blog/images/news/long-dien.jpg" width="100%;" alt="diet moi br"/>
-							<h3><a href="dietmoi/longdien/diet-moi-long-dien.md" title="diệt mối br" target="_blank">Long Điền</a></h3>
+							<h3>Long Điền</h3>
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
@@ -64,7 +64,7 @@
 						</td>
 						<td style="width: 50%;">
 							<img class="image" src="https://wiki.thuongmai.blog/images/news/xuyen-moc.jpg" width="100%;" alt="diet moi br"/>
-							<h3><a href="dietmoi/xuyenmoc/diet-moi-xuyen-moc.md" title="diệt mối br" target="_blank">Xuyên Mộc</a></h3>
+							<h3>Xuyên Mộc</h3>
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
@@ -78,7 +78,7 @@
 					<tr>
 						<td style="width: 50%;">
 							<img class="image" src="https://wiki.thuongmai.blog/images/news/tan-thanh.jpg" width="100%;" alt="diet moi br"/>
-							<h3><a href="dietmoi/tanthanh/diet-moi-tan-thanh.md" title="diệt mối br" target="_blank">Tân Thành</a></h3>
+							<h3>Tân Thành</h3>
 							<div style="font-size: 10px;"><i>2024-03-25</i> &nbsp; <i>dietmoibr</i> &nbsp; <i>100/100/5</i></div>
 							<p>
 								<ul>
