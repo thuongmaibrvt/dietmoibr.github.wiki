@@ -29,7 +29,7 @@
 									<li>Phước Hưng</li>
 									<li>Hòa Long</li>
 									<li></li>
-								</ul><br>
+								</ul>
 								Diệt mối Bà Rịa Long Tâm Phước Nguyên Phước Hưng Hòa Long... giá rẻ.
 							</p>
 						</td>
@@ -44,7 +44,7 @@
 									<li>Phường 7</li>
 									<li>Phường 8</li>
 									<li>Phường 10</li>
-								</ul><br>
+								</ul>
 								Diệt mối Vũng Tàu phường 7 phường 8 phường 10 Rạch Dừa Gò Găng... giá rẻ.
 							</p>
 						</td>
@@ -58,7 +58,7 @@
 								<ul>
 									<li>Phước Hải</li>
 									<li>Long Hải</li>
-								</ul><br>
+								</ul>
 								Diệt mối Long Điền An Ngãi An Nhứt Phước Hải Long Hải... giá rẻ.
 							</p>
 						</td>
@@ -70,7 +70,7 @@
 								<ul>
 									<li>Phước Thuận</li>
 									<li></li>
-								</ul><br>
+								</ul>
 								Diệt mối Xuyên Mộc Hồ Tràm Phước Thuận Phước Bửu... giá rẻ.
 							</p>
 						</td>
@@ -84,7 +84,7 @@
 								<ul>
 									<li>Mỹ Xuân</li>
 									<li>Phú Mỹ</li>
-								</ul><br>
+								</ul>
 								Diệt mối Tân Thành Mỹ Xuân Phú Mỹ Tốc Tiên Châu Pha Ngãi Giao... giá rẻ.
 							</p>
 						</td>
