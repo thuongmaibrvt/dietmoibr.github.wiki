@@ -1,7 +1,16 @@
 # <a rel="tag" href="https://dietmoibr.thuongmai.blog/diet-moi-tan-goc.html" target="_blank" title="Diệt mối">Diệt mối</a>&nbsp;&nbsp;&nbsp;[![Diệt mối](https://dietmoibr.thuongmai.blog/image/pinterest.png "Pinterest")](https://www.pinterest.com/moiphuongnam/)&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://dietmoibr.thuongmai.blog/image/youtube.png "Youtube")](https://www.youtube.com/@dietmoigianvungtau4923)
 
-<p>Diệt mối toàn quốc Bà Rịa Vũng Tàu Long Điền Tân Thành Xuyên Mộc Việt Nam, dịch vụ toàn quốc bao gồm côn trùng mối ruồi muỗi kiến gián chuột bọ chuyên nghiệp.</p>
-<p>Diệt mối phục vụ tại nhà khách nhà nghỉ resort khách sạn khu văn hóa điểm vui chơi điểm du lịch dịch vụ khu nghỉ dưỡng biệt thự nhà hàng sòng bài sân bóng trường học kho xưởng.</p>
+<table style="width: 100%; border: none; font-size: 18px;">
+<tr>
+	<td style="width: 20%;"><div>
+		<img style="width: 512px; height: 512px;" src="https://wiki.thuongmai.blog/images/6/69/Logo-biet-thu-anh-tinh-long-tam.jpg" alt="diet moi"/>
+	</div></td>
+	<td style="width: 80%;"><div>
+		<p>Diệt mối toàn quốc Bà Rịa Vũng Tàu Long Điền Tân Thành Xuyên Mộc Việt Nam, dịch vụ toàn quốc bao gồm côn trùng mối ruồi muỗi kiến gián chuột bọ chuyên nghiệp.</p>
+		<p>Diệt mối phục vụ tại nhà khách nhà nghỉ resort khách sạn khu văn hóa điểm vui chơi điểm du lịch dịch vụ khu nghỉ dưỡng biệt thự nhà hàng sòng bài sân bóng trường học kho xưởng.</p>
+	</div></td>
+</tr>
+</table>
 <ul>
 	<li>Vũ Văn Tiến (giám đốc)</li>
 	<li><a href="https://zalo.me/869202254" title="Diệt mối" target="_blank">84 915-550-788</a> (tư vấn)</li>
