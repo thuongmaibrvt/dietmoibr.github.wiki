@@ -57,3 +57,60 @@
 	<td style="width: 50%;"></td>
 </tr>
 </table>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/b/b0/512-longdien.jpg" width="100%" height="237px" alt="diet moi" />
+<h2>Long Điền</h2>
+<table style="width: 100%; border: none;">
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-hang-long-hai.html" title="Diệt mối" target="_blank">Long Hải</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-bep-phuoc-hai.html" title="Diệt mối" target="_blank">Phước Hải</a>
+	</td>
+</tr>
+</table>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/4/4b/512-tanthanh.jpg" width="100%" height="237px" alt="diet moi" />
+<h2>Tân Thành</h2>
+<table style="width: 100%; border: none;">
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-biet-thu-my-xuan.html" title="Diệt mối" target="_blank">Biệt thự Mỹ Xuân</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-cong-ty-my-xuan.html" title="Diệt mối" target="_blank">Công ty Mỹ Xuân</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-ca-phe-vuon-my-xuan.html" title="Diệt mối" target="_blank">Cà phê Mỹ Xuân</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-lau-phu-my.html" title="Diệt mối" target="_blank">Nhà lầu Phú Mỹ</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-bep-phu-my.html" title="Diệt mối" target="_blank">Nhà bếp Phú Mỹ</a>
+	</td>
+	<td style="width: 50%;"></td>
+</tr>
+</table>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/a/ac/512-xuyenmoc.jpg" width="100%" height="237px" alt="diet moi" />
+<h2>Xuyên Mộc</h2>
+<table style="width: 100%; border: none;">
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/xuyenmoc/diet-moi-xuyen-moc-song-bai-phuoc-thuan.html" title="Diệt mối" target="_blank">Phước Thuận</a>
+	</td>
+	<td style="width: 50%;"></td>
+</tr>
+</table>
