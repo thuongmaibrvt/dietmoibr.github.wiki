@@ -7,6 +7,10 @@
 	</div></td>
 	<td style="width: 80%;"><div>
 		<p>Diệt mối toàn quốc Bà Rịa Vũng Tàu Long Điền Tân Thành Xuyên Mộc Việt Nam, dịch vụ toàn quốc bao gồm côn trùng mối ruồi muỗi kiến gián chuột bọ chuyên nghiệp.</p>
+		<ul>
+			<li>Vũ Văn Tiến (giám đốc)</li>
+			<li><a href="https://zalo.me/869202254" title="Diệt mối" target="_blank">84 915-550-788</a> (tư vấn)</li>
+		</ul>
 		<p>Diệt mối phục vụ tại nhà khách nhà nghỉ resort khách sạn khu văn hóa điểm vui chơi điểm du lịch dịch vụ khu nghỉ dưỡng biệt thự nhà hàng sòng bài sân bóng trường học kho xưởng.</p>
 	</div></td>
 </tr>
