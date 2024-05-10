@@ -1,6 +1,6 @@
 <h2>Phương Nam</h2>
 
-<div style="max-width: 100%; position: center;"><img src="https://wiki.thuongmai.blog/images/0/00/Zalo-diet-moi-phuong-nam.jpg" width="250px" height="250px" alt="diet moi" /></div>
+<img style="width: 100%;" src="https://wiki.thuongmai.blog/images/0/00/Zalo-diet-moi-phuong-nam.jpg" width="250px" height="250px" alt="diet moi" />
 <ul>
 	<li>0915 550 788</li>
 	<li>0987 220 014</li>
