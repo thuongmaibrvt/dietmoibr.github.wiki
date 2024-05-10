@@ -13,18 +13,18 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-biet-thu-long-tam.html" title="Diệt mối" target="_blank">Long Tâm</a>
+		Biệt thự <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-biet-thu-long-tam.html" title="Diệt mối" target="_blank">Long Tâm</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-kho-hoa-long.html" title="Diệt mối" target="_blank">Hòa Long</a>
+		Nhà kho <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-kho-hoa-long.html" title="Diệt mối" target="_blank">Hòa Long</a>
 	</td>
 </tr>
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-lau-phuoc-nguyen.html" title="Diệt mối" target="_blank">Phước Nguyên</a>
+		Nhà lầu <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-lau-phuoc-nguyen.html" title="Diệt mối" target="_blank">Phước Nguyên</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-san-bong-phuoc-hung.html" title="Diệt mối" target="_blank">Phước Hưng</a>
+		Sân bóng <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-san-bong-phuoc-hung.html" title="Diệt mối" target="_blank">Phước Hưng</a>
 	</td>
 </tr>
 </table>
@@ -36,23 +36,23 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-khach-san-phuong-2.html" title="Diệt mối" target="_blank">Phường 2</a>
+		Khách sạn <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-khach-san-phuong-2.html" title="Diệt mối" target="_blank">Phường 2</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-biet-thu-phuong-5.html" title="Diệt mối" target="_blank">Phường 5</a>
-	</td>
-</tr>
-<tr>
-	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-hang-phuong-7.html" title="Diệt mối" target="_blank">Phường 7</a>
-	</td>
-	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-8.html" title="Diệt mối" target="_blank">Phường 8</a>
+		Biệt thự <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-biet-thu-phuong-5.html" title="Diệt mối" target="_blank">Phường 5</a>
 	</td>
 </tr>
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-10.html" title="Diệt mối" target="_blank">Phường 10</a>
+		Nhà hàng <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-hang-phuong-7.html" title="Diệt mối" target="_blank">Phường 7</a>
+	</td>
+	<td style="width: 50%;">
+		Nhà lầu <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-8.html" title="Diệt mối" target="_blank">Phường 8</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		Nhà lầu <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-10.html" title="Diệt mối" target="_blank">Phường 10</a>
 	</td>
 	<td style="width: 50%;"></td>
 </tr>
@@ -65,10 +65,10 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-hang-long-hai.html" title="Diệt mối" target="_blank">Long Hải</a>
+		Nhà hàng <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-hang-long-hai.html" title="Diệt mối" target="_blank">Long Hải</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-bep-phuoc-hai.html" title="Diệt mối" target="_blank">Phước Hải</a>
+		Nhà bếp <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/longdien/diet-moi-long-dien-nha-bep-phuoc-hai.html" title="Diệt mối" target="_blank">Phước Hải</a>
 	</td>
 </tr>
 </table>
@@ -80,23 +80,23 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-biet-thu-my-xuan.html" title="Diệt mối" target="_blank">Biệt thự Mỹ Xuân</a>
+		Biệt thự <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-biet-thu-my-xuan.html" title="Diệt mối" target="_blank">Mỹ Xuân</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-cong-ty-my-xuan.html" title="Diệt mối" target="_blank">Công ty Mỹ Xuân</a>
-	</td>
-</tr>
-<tr>
-	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-ca-phe-vuon-my-xuan.html" title="Diệt mối" target="_blank">Cà phê Mỹ Xuân</a>
-	</td>
-	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-lau-phu-my.html" title="Diệt mối" target="_blank">Nhà lầu Phú Mỹ</a>
+		Công ty <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-cong-ty-my-xuan.html" title="Diệt mối" target="_blank">Mỹ Xuân</a>
 	</td>
 </tr>
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-bep-phu-my.html" title="Diệt mối" target="_blank">Nhà bếp Phú Mỹ</a>
+		Cà phê <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-ca-phe-vuon-my-xuan.html" title="Diệt mối" target="_blank">Mỹ Xuân</a>
+	</td>
+	<td style="width: 50%;">
+		Nhà lầu <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-lau-phu-my.html" title="Diệt mối" target="_blank">Phú Mỹ</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		Nhà bếp <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/tanthanh/diet-moi-tan-thanh-nha-bep-phu-my.html" title="Diệt mối" target="_blank">Phú Mỹ</a>
 	</td>
 	<td style="width: 50%;"></td>
 </tr>
@@ -109,7 +109,7 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/xuyenmoc/diet-moi-xuyen-moc-song-bai-phuoc-thuan.html" title="Diệt mối" target="_blank">Phước Thuận</a>
+		Sòng bài <a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/xuyenmoc/diet-moi-xuyen-moc-song-bai-phuoc-thuan.html" title="Diệt mối" target="_blank">Phước Thuận</a>
 	</td>
 	<td style="width: 50%;"></td>
 </tr>
