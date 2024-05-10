@@ -1,4 +1,4 @@
-## Diệt mối Phương Nam
+## Diệt mối <a rel="tag" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria.html" target="_blank" title="Diệt mối">Bà Rịa</a>&nbsp;&nbsp;&nbsp;[![Diệt mối Bà Rịa](https://dietmoibr.thuongmai.blog/image/pinterest.png "Pinterest")](https://www.pinterest.com/moiphuongnam/)&nbsp;&nbsp;&nbsp;[![itvtbadboy](https://dietmoibr.thuongmai.blog/image/youtube.png "Youtube")](https://www.youtube.com/@dietmoigianvungtau4923)
 
 * Tư vấn nhanh +84 [915 550 788](https://zalo.me/915550788)
 * Thuế của công ty 3502 339 313
