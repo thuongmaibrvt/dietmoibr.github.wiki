@@ -13,10 +13,18 @@
 <table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
-		<a rel="tag" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-biet-thu-long-tam.html" title="Diệt mối" target="_blank">Long Tâm</a>
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-biet-thu-long-tam.html" title="Diệt mối" target="_blank">Long Tâm</a>
 	</td>
 	<td style="width: 50%;">
-		<a rel="tag" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-kho-hoa-long.html" title="Diệt mối" target="_blank">Hòa Long</a>
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-kho-hoa-long.html" title="Diệt mối" target="_blank">Hòa Long</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-nha-lau-phuoc-nguyen.html" title="Diệt mối" target="_blank">Phước Nguyên</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-san-bong-phuoc-hung.html" title="Diệt mối" target="_blank">Phước Hưng</a>
 	</td>
 </tr>
 </table>
