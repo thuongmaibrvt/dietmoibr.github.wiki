@@ -1,6 +1,5 @@
 ## Diệt mối Phương Nam
 
-<div style="max-width: 100%;"><iframe src="https://www.thuongmai.blog/iframe/iframe-moitangoc.html"></iframe></div>
 * Tư vấn nhanh +84 [915 550 788](https://zalo.me/915550788)
 * Thuế của công ty 3502 339 313
 * Địa chỉ 111E Võ Thi Sáu Bà Rịa
