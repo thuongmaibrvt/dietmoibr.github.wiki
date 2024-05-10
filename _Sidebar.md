@@ -28,3 +28,32 @@
 	</td>
 </tr>
 </table>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/a/a7/512-vungtau.jpg" width="100%" height="237px" alt="diet moi" />
+<h2>Vũng Tàu</h2>
+<table style="width: 100%; border: none;">
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-khach-san-phuong-2.html" title="Diệt mối" target="_blank">Phường 2</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-biet-thu-phuong-5.html" title="Diệt mối" target="_blank">Phường 5</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-hang-phuong-7.html" title="Diệt mối" target="_blank">Phường 7</a>
+	</td>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-8.html" title="Diệt mối" target="_blank">Phường 8</a>
+	</td>
+</tr>
+<tr>
+	<td style="width: 50%;">
+		<a rel="bookmark" href="https://dietmoibr.thuongmai.blog/dietmoi/vungtau/diet-moi-vung-tau-nha-lau-phuong-10.html" title="Diệt mối" target="_blank">Phường 10</a>
+	</td>
+	<td style="width: 50%;"></td>
+</tr>
+</table>
