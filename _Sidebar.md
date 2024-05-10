@@ -1,5 +1,5 @@
-<h2>Phương Nam</h2>
 <img src="https://wiki.thuongmai.blog/images/0/00/Zalo-diet-moi-phuong-nam.jpg" width="100%" height="237px" alt="diet moi" />
+<h2>Phương Nam</h2>
 <ul>
 	<li>0915 550 788</li>
 	<li>0987 220 014</li>
@@ -8,9 +8,9 @@
 
 <hr>
 
-<h2>Bà Rịa</h2>
 <img src="https://wiki.thuongmai.blog/images/f/f9/512-baria.jpg" width="100%" height="237px" alt="diet moi" />
-<table style="width: 100%; border: none; font-size: 18px;">
+<h2>Bà Rịa</h2>
+<table style="width: 100%; border: none;">
 <tr>
 	<td style="width: 50%;">
 		<a rel="tag" href="https://dietmoibr.thuongmai.blog/dietmoi/baria/diet-moi-ba-ria-biet-thu-long-tam.html" title="Diệt mối" target="_blank">Long Tâm</a>
